@@ -2,9 +2,17 @@
 
 Multi-location inventory and stock transfers with React, Vite, InsForge and PostgreSQL.
 
-Choose **Demo Owner**, open **Items** and move three packing boxes from West depot to East depot. **History** records the move, and **Travel** compares the items at both locations. Browser storage keeps the demo inventory between visits.
+![Moving three units of the fictional Packing box between two depots](docs/transfer.png)
 
-![NomadStock dashboard with fictional inventory](docs/dashboard.png)
+## Follow a stock transfer
+
+Open **Items**, select the transfer action for **Packing box**, enter a quantity and confirm. Compare the two balances, then open **History** to see the movement. The browser retains both balances when you reload.
+
+<details><summary>View the depot dashboard</summary>
+
+![Inventory dashboard with synthetic stock](docs/dashboard.png)
+
+</details>
 
 ## Run locally
 
@@ -24,6 +32,7 @@ For database mode, apply the SQL files in order to a disposable InsForge project
 ## Verify
 
 ```sh
+npm test
 npm run build
 npx tsc --noEmit
 ```
