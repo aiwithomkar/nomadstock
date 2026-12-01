@@ -2,15 +2,15 @@
 
 Multi-location inventory and stock transfers with React, Vite, InsForge and PostgreSQL.
 
-![Moving three units of the fictional Packing box between two depots](docs/transfer.png)
+![Depot dashboard with inventory balances and a travel checklist](docs/dashboard.png)
 
 ## Follow a stock transfer
 
 Open **Items**, select the transfer action for **Packing box**, enter a quantity and confirm. Compare the two balances, then open **History** to see the movement. The browser retains both balances when you reload.
 
-<details><summary>View the depot dashboard</summary>
+<details><summary>View the stock-transfer dialog</summary>
 
-![Inventory dashboard with synthetic stock](docs/dashboard.png)
+![Moving three sample packing boxes between depots](docs/transfer.png)
 
 </details>
 
